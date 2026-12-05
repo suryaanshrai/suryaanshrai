@@ -57,6 +57,6 @@
 <p align="center">
   <sub><code>&gt;&gt;&gt; random.choice(me.fun_facts)</code></sub><br>
 <!-- FACT:START -->
-<em>Git was written by Linus Torvalds in about ten days in 2005.</em>
+<em>There are more possible games of chess than atoms in the observable universe.</em>
 <!-- FACT:END -->
 </p>
