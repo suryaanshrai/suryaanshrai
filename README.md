@@ -57,6 +57,6 @@
 <p align="center">
   <sub><code>&gt;&gt;&gt; random.choice(me.fun_facts)</code></sub><br>
 <!-- FACT:START -->
-<em>There are more possible games of chess than atoms in the observable universe.</em>
+<em>Light from the Sun takes about 8 minutes and 20 seconds to reach Earth.</em>
 <!-- FACT:END -->
 </p>
