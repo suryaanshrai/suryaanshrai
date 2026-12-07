@@ -57,6 +57,6 @@
 <p align="center">
   <sub><code>&gt;&gt;&gt; random.choice(me.fun_facts)</code></sub><br>
 <!-- FACT:START -->
-<em>Light from the Sun takes about 8 minutes and 20 seconds to reach Earth.</em>
+<em>The word &quot;robot&quot; comes from the Czech &quot;robota&quot;, meaning forced labour.</em>
 <!-- FACT:END -->
 </p>
