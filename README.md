@@ -57,6 +57,6 @@
 <p align="center">
   <sub><code>&gt;&gt;&gt; random.choice(me.fun_facts)</code></sub><br>
 <!-- FACT:START -->
-<em>Sharks existed before trees did.</em>
+<em>The first 1 GB hard drive (IBM, 1980) weighed about 250 kg.</em>
 <!-- FACT:END -->
 </p>
