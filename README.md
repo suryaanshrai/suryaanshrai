@@ -44,8 +44,8 @@
 <h3 align="center"><code>&gt;&gt;&gt; me.recent()</code></h3>
 
 <!-- NOW:START -->
-- 🔨 Pushed to [suryaanshrai/website](https://github.com/suryaanshrai/website) <sub>· 2 weeks ago</sub>
-- 🔀 Opened PR [#24](https://github.com/suryaanshrai/omnipost-ui/pull/24) in [suryaanshrai/omnipost-ui](https://github.com/suryaanshrai/omnipost-ui) <sub>· 2 weeks ago</sub>
+- 🔨 Pushed to [suryaanshrai/website](https://github.com/suryaanshrai/website) <sub>· 3 weeks ago</sub>
+- 🔀 Opened PR [#24](https://github.com/suryaanshrai/omnipost-ui/pull/24) in [suryaanshrai/omnipost-ui](https://github.com/suryaanshrai/omnipost-ui) <sub>· 3 weeks ago</sub>
 - 🔨 Pushed to [suryaanshrai/omnipost-api](https://github.com/suryaanshrai/omnipost-api) <sub>· 3 weeks ago</sub>
 - 🔨 Pushed to [suryaanshrai/omnipost-ui](https://github.com/suryaanshrai/omnipost-ui) <sub>· 3 weeks ago</sub>
 - 💬 Commented on [#12 Bump actions/checkout from 4.2.2 to 7.0.1](https://github.com/suryaanshrai/omnipost-api/pull/12) in [suryaanshrai/omnipost-api](https://github.com/suryaanshrai/omnipost-api) <sub>· 3 weeks ago</sub>
@@ -57,6 +57,6 @@
 <p align="center">
   <sub><code>&gt;&gt;&gt; random.choice(me.fun_facts)</code></sub><br>
 <!-- FACT:START -->
-<em>The first 1 GB hard drive (IBM, 1980) weighed about 250 kg.</em>
+<em>Wombat droppings are cube-shaped.</em>
 <!-- FACT:END -->
 </p>
