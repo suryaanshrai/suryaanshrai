@@ -57,6 +57,6 @@
 <p align="center">
   <sub><code>&gt;&gt;&gt; random.choice(me.fun_facts)</code></sub><br>
 <!-- FACT:START -->
-<em>Wombat droppings are cube-shaped.</em>
+<em>A single teaspoon of neutron star would weigh around a billion tonnes.</em>
 <!-- FACT:END -->
 </p>
