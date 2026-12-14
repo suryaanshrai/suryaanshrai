@@ -44,8 +44,8 @@
 <h3 align="center"><code>&gt;&gt;&gt; me.recent()</code></h3>
 
 <!-- NOW:START -->
-- 🍴 Forked [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global) <sub>· today</sub>
-- 🍴 Forked [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) <sub>· today</sub>
+- 🍴 Forked [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global) <sub>· yesterday</sub>
+- 🍴 Forked [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) <sub>· yesterday</sub>
 - 🔨 Pushed to [suryaanshrai/website](https://github.com/suryaanshrai/website) <sub>· 3 weeks ago</sub>
 - 🔀 Opened PR [#24](https://github.com/suryaanshrai/omnipost-ui/pull/24) in [suryaanshrai/omnipost-ui](https://github.com/suryaanshrai/omnipost-ui) <sub>· 3 weeks ago</sub>
 - 🔨 Pushed to [suryaanshrai/omnipost-api](https://github.com/suryaanshrai/omnipost-api) <sub>· 3 weeks ago</sub>
@@ -57,6 +57,6 @@
 <p align="center">
   <sub><code>&gt;&gt;&gt; random.choice(me.fun_facts)</code></sub><br>
 <!-- FACT:START -->
-<em>The Eiffel Tower grows about 15 cm taller in summer as the iron expands.</em>
+<em>Ada Lovelace wrote what is considered the first computer program in the 1840s.</em>
 <!-- FACT:END -->
 </p>
