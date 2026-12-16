@@ -57,6 +57,6 @@
 <p align="center">
   <sub><code>&gt;&gt;&gt; random.choice(me.fun_facts)</code></sub><br>
 <!-- FACT:START -->
-<em>Hot water can sometimes freeze faster than cold water (the Mpemba effect).</em>
+<em>There is a planet, 55 Cancri e, that may be partly made of diamond.</em>
 <!-- FACT:END -->
 </p>
