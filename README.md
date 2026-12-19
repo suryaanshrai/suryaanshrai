@@ -44,12 +44,10 @@
 <h3 align="center"><code>&gt;&gt;&gt; me.recent()</code></h3>
 
 <!-- NOW:START -->
-- 🍴 Forked [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global) <sub>· 5 days ago</sub>
-- 🍴 Forked [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) <sub>· 5 days ago</sub>
+- 🍴 Forked [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global) <sub>· 6 days ago</sub>
+- 🍴 Forked [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) <sub>· 6 days ago</sub>
 - 🔨 Pushed to [suryaanshrai/website](https://github.com/suryaanshrai/website) <sub>· 4 weeks ago</sub>
 - 🔀 Opened PR [#24](https://github.com/suryaanshrai/omnipost-ui/pull/24) in [suryaanshrai/omnipost-ui](https://github.com/suryaanshrai/omnipost-ui) <sub>· 4 weeks ago</sub>
-- 🔨 Pushed to [suryaanshrai/omnipost-api](https://github.com/suryaanshrai/omnipost-api) <sub>· 4 weeks ago</sub>
-- 🔨 Pushed to [suryaanshrai/omnipost-ui](https://github.com/suryaanshrai/omnipost-ui) <sub>· 4 weeks ago</sub>
 <!-- NOW:END -->
 
 <br>
@@ -57,6 +55,6 @@
 <p align="center">
   <sub><code>&gt;&gt;&gt; random.choice(me.fun_facts)</code></sub><br>
 <!-- FACT:START -->
-<em>Tardigrades can survive the vacuum of space.</em>
+<em>The @ symbol was picked for email by Ray Tomlinson in 1971 because it was rarely used.</em>
 <!-- FACT:END -->
 </p>
