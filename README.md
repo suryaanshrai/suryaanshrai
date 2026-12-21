@@ -44,9 +44,8 @@
 <h3 align="center"><code>&gt;&gt;&gt; me.recent()</code></h3>
 
 <!-- NOW:START -->
-- 🍴 Forked [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global) <sub>· 7 days ago</sub>
-- 🍴 Forked [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) <sub>· 7 days ago</sub>
-- 🔨 Pushed to [suryaanshrai/website](https://github.com/suryaanshrai/website) <sub>· 4 weeks ago</sub>
+- 🍴 Forked [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global) <sub>· 8 days ago</sub>
+- 🍴 Forked [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) <sub>· 8 days ago</sub>
 <!-- NOW:END -->
 
 <br>
@@ -54,6 +53,6 @@
 <p align="center">
   <sub><code>&gt;&gt;&gt; random.choice(me.fun_facts)</code></sub><br>
 <!-- FACT:START -->
-<em>Your brain uses roughly 20% of your body&#x27;s energy.</em>
+<em>The first domain ever registered was symbolics.com, in 1985.</em>
 <!-- FACT:END -->
 </p>
