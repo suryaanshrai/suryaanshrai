@@ -44,9 +44,9 @@
 <h3 align="center"><code>&gt;&gt;&gt; me.recent()</code></h3>
 
 <!-- NOW:START -->
-- 🔨 Pushed to [suryaanshrai/WikiWooWoo](https://github.com/suryaanshrai/WikiWooWoo) <sub>· today</sub>
-- 🍴 Forked [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global) <sub>· 9 days ago</sub>
-- 🍴 Forked [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) <sub>· 9 days ago</sub>
+- 🔨 Pushed to [suryaanshrai/WikiWooWoo](https://github.com/suryaanshrai/WikiWooWoo) <sub>· yesterday</sub>
+- 🍴 Forked [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global) <sub>· 10 days ago</sub>
+- 🍴 Forked [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) <sub>· 10 days ago</sub>
 <!-- NOW:END -->
 
 <br>
@@ -54,6 +54,6 @@
 <p align="center">
   <sub><code>&gt;&gt;&gt; random.choice(me.fun_facts)</code></sub><br>
 <!-- FACT:START -->
-<em>Sound travels about four times faster in water than in air.</em>
+<em>&quot;import this&quot; in Python prints the Zen of Python.</em>
 <!-- FACT:END -->
 </p>
