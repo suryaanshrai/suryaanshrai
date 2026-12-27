@@ -44,9 +44,10 @@
 <h3 align="center"><code>&gt;&gt;&gt; me.recent()</code></h3>
 
 <!-- NOW:START -->
-- 🔨 Pushed to [suryaanshrai/WikiWooWoo](https://github.com/suryaanshrai/WikiWooWoo) <sub>· 3 days ago</sub>
-- 🍴 Forked [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global) <sub>· 13 days ago</sub>
-- 🍴 Forked [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) <sub>· 13 days ago</sub>
+- 🔨 Pushed to [suryaanshrai/website](https://github.com/suryaanshrai/website) <sub>· today</sub>
+- 🔨 Pushed to [suryaanshrai/WikiWooWoo](https://github.com/suryaanshrai/WikiWooWoo) <sub>· 4 days ago</sub>
+- 🍴 Forked [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global) <sub>· 2 weeks ago</sub>
+- 🍴 Forked [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) <sub>· 2 weeks ago</sub>
 <!-- NOW:END -->
 
 <br>
@@ -54,6 +55,6 @@
 <p align="center">
   <sub><code>&gt;&gt;&gt; random.choice(me.fun_facts)</code></sub><br>
 <!-- FACT:START -->
-<em>Scientists once believed all of space was filled with a substance called &quot;ether&quot;.</em>
+<em>Python is named after Monty Python&#x27;s Flying Circus, not the snake.</em>
 <!-- FACT:END -->
 </p>
