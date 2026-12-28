@@ -44,8 +44,8 @@
 <h3 align="center"><code>&gt;&gt;&gt; me.recent()</code></h3>
 
 <!-- NOW:START -->
-- 🔨 Pushed to [suryaanshrai/website](https://github.com/suryaanshrai/website) <sub>· today</sub>
-- 🔨 Pushed to [suryaanshrai/WikiWooWoo](https://github.com/suryaanshrai/WikiWooWoo) <sub>· 4 days ago</sub>
+- 🔨 Pushed to [suryaanshrai/website](https://github.com/suryaanshrai/website) <sub>· yesterday</sub>
+- 🔨 Pushed to [suryaanshrai/WikiWooWoo](https://github.com/suryaanshrai/WikiWooWoo) <sub>· 6 days ago</sub>
 - 🍴 Forked [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global) <sub>· 2 weeks ago</sub>
 - 🍴 Forked [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) <sub>· 2 weeks ago</sub>
 <!-- NOW:END -->
@@ -55,6 +55,6 @@
 <p align="center">
   <sub><code>&gt;&gt;&gt; random.choice(me.fun_facts)</code></sub><br>
 <!-- FACT:START -->
-<em>Python is named after Monty Python&#x27;s Flying Circus, not the snake.</em>
+<em>The first computer &quot;bug&quot; was a real moth, taped into the Harvard Mark II logbook in 1947.</em>
 <!-- FACT:END -->
 </p>
