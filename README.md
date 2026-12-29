@@ -44,7 +44,7 @@
 <h3 align="center"><code>&gt;&gt;&gt; me.recent()</code></h3>
 
 <!-- NOW:START -->
-- 🔨 Pushed to [suryaanshrai/website](https://github.com/suryaanshrai/website) <sub>· yesterday</sub>
+- 🔨 Pushed to [suryaanshrai/website](https://github.com/suryaanshrai/website) <sub>· 2 days ago</sub>
 - 🔨 Pushed to [suryaanshrai/WikiWooWoo](https://github.com/suryaanshrai/WikiWooWoo) <sub>· 6 days ago</sub>
 - 🍴 Forked [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global) <sub>· 2 weeks ago</sub>
 - 🍴 Forked [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) <sub>· 2 weeks ago</sub>
@@ -55,6 +55,6 @@
 <p align="center">
   <sub><code>&gt;&gt;&gt; random.choice(me.fun_facts)</code></sub><br>
 <!-- FACT:START -->
-<em>The first computer &quot;bug&quot; was a real moth, taped into the Harvard Mark II logbook in 1947.</em>
+<em>Octopuses have three hearts, and two of them stop beating when they swim.</em>
 <!-- FACT:END -->
 </p>
