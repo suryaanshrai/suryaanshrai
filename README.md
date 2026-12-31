@@ -44,8 +44,8 @@
 <h3 align="center"><code>&gt;&gt;&gt; me.recent()</code></h3>
 
 <!-- NOW:START -->
-- 🔨 Pushed to [suryaanshrai/website](https://github.com/suryaanshrai/website) <sub>· 3 days ago</sub>
-- 🔨 Pushed to [suryaanshrai/WikiWooWoo](https://github.com/suryaanshrai/WikiWooWoo) <sub>· 7 days ago</sub>
+- 🔨 Pushed to [suryaanshrai/website](https://github.com/suryaanshrai/website) <sub>· 4 days ago</sub>
+- 🔨 Pushed to [suryaanshrai/WikiWooWoo](https://github.com/suryaanshrai/WikiWooWoo) <sub>· 8 days ago</sub>
 - 🍴 Forked [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global) <sub>· 2 weeks ago</sub>
 - 🍴 Forked [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) <sub>· 2 weeks ago</sub>
 <!-- NOW:END -->
@@ -55,6 +55,6 @@
 <p align="center">
   <sub><code>&gt;&gt;&gt; random.choice(me.fun_facts)</code></sub><br>
 <!-- FACT:START -->
-<em>A day on Venus is longer than a year on Venus.</em>
+<em>Honey found in ancient Egyptian tombs was still edible.</em>
 <!-- FACT:END -->
 </p>
